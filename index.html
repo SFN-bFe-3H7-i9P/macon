@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKS LAB — Магазин оригинальных кроссовок Nike и Jordan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">KICKS <span>LAB</span></a>
+            <nav class="nav">
+                <a href="#about" class="nav__link">О магазине</a>
+                <a href="#catalog" class="nav__link">Каталог</a>
+                <a href="#order" class="nav__link">Заказать</a>
+                <a href="#contacts" class="nav__link">Контакты</a>
+            </nav>
+            <a href="tel:+78005553535" class="header__phone">+7 (800) 555-35-35</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <span class="hero__badge">Скидка 10% на первый заказ</span>
+                    <h1 class="hero__title">Культовые силуэты Nike &amp; Air Jordan</h1>
+                    <p class="hero__subtitle">
+                        Оригинальные модели Air Force 1, Air Jordan 1 и Air Jordan 5 в наличии. 
+                        Подбор точного размера по длине стопы и быстрая доставка с примеркой.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#catalog" class="btn btn--primary">Перейти в каталог</a>
+                        <a href="#order" class="btn btn--outline">Оформить заявку</a>
+                    </div>
+                </div>
+                <div class="hero__image-wrap">
+                    <img src="images/hero-jordan.jpg" alt="Кроссовки Nike Air Jordan 1 Retro High OG" class="hero__image">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">О магазине KICKS LAB</h2>
+                <p class="section-desc">
+                    Мы специализируемся на продаже проверенных временем классических моделей Nike и Jordan. 
+                    Каждая пара проходит строгую проверку подлинности перед отправкой покупателю.
+                </p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3 class="feature-card__title">Гарантия оригинала</h3>
+                        <p class="feature-card__text">Поставляем только оригинальную продукцию с проверкой по артикулу и штрихкоду.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-card__title">Быстрая доставка</h3>
+                        <p class="feature-card__text">Отправляем заказы в день подтверждения по всей России курьерской службой или СДЭК.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-card__title">Подбор размера</h3>
+                        <p class="feature-card__text">Менеджер поможет подобрать пару в сетке EU / RUS или точно по сантиметрам стопы.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-card__title">Удобная оплата</h3>
+                        <p class="feature-card__text">Оплата при получении после примерки пары либо онлайн-переводом без комиссии.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="catalog">
+            <div class="container">
+                <h2 class="section-title">Каталог коллекции Nike</h2>
+                <p class="section-desc">Выберите понравившуюся модель и нажмите «Заказать» для быстрого оформления заявки.</p>
+                
+                <div class="products-grid">
+                    <article class="product-card" data-badge="Хит">
+                        <div class="product-card__img-box">
+                            <img src="images/af1-white.jpg" alt="Nike Air Force 1 '07 White">
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__brand">Nike Sportswear</span>
+                            <h3 class="product-card__title">Nike Air Force 1 '07 White</h3>
+                            <p class="product-card__sizes">Размеры (EU): 38, 39, 40, 41, 42, 43, 44</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">13 490 ₽</span>
+                                <a href="#order" class="btn btn--small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-badge="Топ">
+                        <div class="product-card__img-box">
+                            <img src="images/aj1-chicago.jpg" alt="Air Jordan 1 Retro High OG">
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__brand">Jordan Brand</span>
+                            <h3 class="product-card__title">Air Jordan 1 Retro High OG</h3>
+                            <p class="product-card__sizes">Размеры (EU): 40, 41, 42, 43, 44, 45</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">21 990 ₽</span>
+                                <a href="#order" class="btn btn--small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-badge="Новинка">
+                        <div class="product-card__img-box">
+                            <img src="images/aj5-retro.jpg" alt="Air Jordan 5 Retro">
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__brand">Jordan Brand</span>
+                            <h3 class="product-card__title">Air Jordan 5 Retro</h3>
+                            <p class="product-card__sizes">Размеры (EU): 40.5, 41, 42, 43, 44</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">23 490 ₽</span>
+                                <a href="#order" class="btn btn--small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-badge="Классика">
+                        <div class="product-card__img-box">
+                            <img src="images/af1-black.jpg" alt="Nike Air Force 1 '07 Black">
+                        </div>
+                        <div class="product-card__body">
+                            <span class="product-card__brand">Nike Sportswear</span>
+                            <h3 class="product-card__title">Nike Air Force 1 '07 Black</h3>
+                            <p class="product-card__sizes">Размеры (EU): 39, 40, 41, 42, 43, 44, 45</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">13 490 ₽</span>
+                                <a href="#order" class="btn btn--small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="order" class="order">
+            <div class="container order__inner">
+                <div class="order__info">
+                    <h2 class="section-title">Оформление заказа</h2>
+                    <p class="order__text">
+                        Оставьте заявку на бронирование пары. Менеджер свяжется с вами в течение 15 минут, 
+                        подтвердит наличие выбранного размера и уточнит способ доставки.
+                    </p>
+                    <ul class="order__list">
+                        <li>Бесплатная примерка до 2 пар при доставке курьером</li>
+                        <li>Возврат и обмен в течение 14 дней</li>
+                        <li>Скидка 10% активируется автоматически при первом обращении</li>
+                    </ul>
+                </div>
+
+                <form action="send.php" method="POST" class="order-form">
+                    <div class="form-group">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" placeholder="Например, Александр" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Номер телефона *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="model">Модель кроссовок *</label>
+                            <select id="model" name="model" required>
+                                <option value="Nike Air Force 1 '07 White">Nike Air Force 1 '07 White</option>
+                                <option value="Air Jordan 1 Retro High OG">Air Jordan 1 Retro High OG</option>
+                                <option value="Air Jordan 5 Retro">Air Jordan 5 Retro</option>
+                                <option value="Nike Air Force 1 '07 Black">Nike Air Force 1 '07 Black</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="size">Размер (EU / см) *</label>
+                            <select id="size" name="size" required>
+                                <option value="38 EU">38 EU (24 см)</option>
+                                <option value="39 EU">39 EU (24.5 см)</option>
+                                <option value="40 EU">40 EU (25 см)</option>
+                                <option value="41 EU">41 EU (26 см)</option>
+                                <option value="42 EU" selected>42 EU (26.5 см)</option>
+                                <option value="43 EU">43 EU (27.5 см)</option>
+                                <option value="44 EU">44 EU (28 см)</option>
+                                <option value="45 EU">45 EU (29 см)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment">Комментарий к заказу</label>
+                        <textarea id="comment" name="comment" rows="3" placeholder="Укажите город доставки или удобное время для звонка"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <a href="#" class="logo logo--light">KICKS <span>LAB</span></a>
+                <p class="footer__desc">Магазин оригинальных кроссовок Nike &amp; Jordan.</p>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Адрес и режим работы</h4>
+                <p>г. Саранск, ул. Советская, д. 45</p>
+                <p>Ежедневно с 10:00 до 21:00</p>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Связь с нами</h4>
+                <p>Тел.: <a href="tel:+78005553535">+7 (800) 555-35-35</a></p>
+                <p>E-mail: <a href="mailto:info@kickslab-shop.ru">info@kickslab-shop.ru</a></p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© 2026 KICKS LAB. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
